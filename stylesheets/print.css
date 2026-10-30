@@ -1,0 +1,28 @@
+/* Print: compact, black on white, one to two pages. */
+@page { margin: 0.8cm; }
+.pdf-link { display: none !important; }
+body { padding: 0; background: #fff; font-size: 90%; color: #000; }
+.resume { max-width: none; margin: 0; padding: 0; background: none; font-size: 10px; font-family: 'Cousine', "Liberation Mono", monospace; }
+.resume a { color: #000 !important; text-decoration: none; }
+.resume-title-name { font-size: 1.6em; padding: 0; }
+.resume hr { border-top: 2px solid #000; margin: 0.4em 0; }
+.resume-sub-header { padding: 0; }
+.profession p { font-size: 1.2em; margin: 0; }
+.title-location { padding: 0; margin: 0; }
+.title-location p { margin: 0; font-size: 11px; }
+#objective { max-width: none; margin: 0.8em 0 0.6em; }
+#objective p { padding: 0; line-height: 1.4; }
+.section { display: flex; margin-bottom: 0.4em; }
+.resume dt { flex: 0 0 13%; height: auto; font-size: 12px; font-weight: bold; padding: 0 1em 0 0; border-right: 1px solid #000; }
+.resume dd { padding-left: 1em; }
+.resume dd > ul { margin: 0 0 0.4em 1.1em; line-height: 1.2; }
+.resume dd > ul > li { padding: 0; margin: 0 0 0.1em; page-break-inside: avoid; }
+.resume h4 { font-size: 13px; margin: 0.4em 0 0; page-break-after: avoid; }
+.resume h4.title-time { margin-bottom: 0; }
+.resume-timeline { color: #444; font-size: 11px; }
+.resume h6.location { font-size: 10px; padding: 0 0 0.3em; }
+.resume h5.resume-group { font-size: 11px; margin: 0.4em 0 0.2em 1.1em; page-break-after: avoid; }
+.res-schools dd h4, .res-schools dd p { display: inline; margin: 0; padding: 0; font-size: 11px; }
+.res-schools dd h4::after { content: " \2014  "; font-weight: normal; }
+.res-schools dd p::after { content: ""; display: block; margin-bottom: 0.2em; }
+.resume h6.location { margin: 0; padding: 0 0 0.1em; line-height: 1.1; }

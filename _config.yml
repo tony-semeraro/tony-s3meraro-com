@@ -1,0 +1,8 @@
+title: "Tony Semeraro - Software Engineer"
+description: "Resume of Tony Semeraro, Senior Software Engineer."
+url: "https://tony-semeraro.github.io"
+permalink: pretty
+include: [".nojekyll"]
+exclude: [README.md, regen-pdf.sh, Gemfile, Gemfile.lock, vendor, .ruby-version]
+kramdown:
+  smart_quotes: ["apos", "apos", "quot", "quot"]

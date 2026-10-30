@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title | default: site.title }}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="author" type="text/plain" href="/humans.txt">
+  <link href="https://fonts.googleapis.com/css?family=Cousine" rel="stylesheet">
+  <link href="/stylesheets/style.css" rel="stylesheet" media="screen">
+  <link href="/stylesheets/print.css" rel="stylesheet" media="print">
+</head>
+<body>
+{{ content }}
+</body>
+</html>

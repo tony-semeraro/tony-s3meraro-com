@@ -1,33 +1,6 @@
-# Ignore bundler config
-/.bundle
-
-# Ignore the build directory
-/build
-
-/bower_components
-
-# Ignore Sass' cache
-/.sass-cache
-
-.rvmrc
+_site/
+.jekyll-cache/
+.sass-cache/
+vendor/
 .DS_Store
-.idea
-=======
-*.rbc
-*.sassc
-.sass-cache
-capybara-*.html
-Gemfile.lock
-.rspec
-/.bundle
-/vendor/bundle
-/log/*
-/tmp/*
-/db/*.sqlite3
-/public/system/*
-/coverage/
-/spec/tmp/*
-**.orig
-rerun.txt
-pickle-email-*.html
-
+._*

@@ -1,0 +1,74 @@
+---
+layout: default
+title: Resume | Tony Semeraro - Software Engineer
+---
+{% assign r = site.data.resume %}
+<div id="resume-wrap" class="resume">
+  <header class="resume-header" itemscope itemtype="http://schema.org/Person">
+    <div class="resume-title-name" itemprop="name"><strong>{{ r.name }}</strong></div>
+    <hr>
+    <div class="resume-sub-header">
+      <div class="resume-title-text profession" itemprop="jobtitle">
+        <p>{{ r.occupation }}</p>
+      </div>
+      <div class="resume-title-text title-location" itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
+        <p><span itemprop="addressLocality">Location: {{ r.location_city }}</span>, <span itemprop="addressRegion">{{ r.location_state }}</span><br>
+          <span itemprop="email">Email: {{ r.email }}</span><br>
+          <a class="pdf-link" href="/Tony-Semeraro-Resume.pdf">Download PDF</a></p>
+      </div>
+    </div>
+  </header>
+  <div id="objective" class="resume-title-text">
+    <p>{{ r.summary }}</p>
+  </div>
+  <dl>
+    <div class="section">
+      <dt>Skills</dt>
+      <dd>
+        <ul>
+          {%- for s in r.skills %}
+          <li><strong>{{ s.label }}:</strong> {{ s.text }}</li>
+          {%- endfor %}
+        </ul>
+      </dd>
+    </div>
+    <div class="section res-highlights">
+      <dt>Experience</dt>
+      <dd>
+        {%- for job in r.experience %}
+        <h4 class="title-time">{% if job.url %}<a href="{{ job.url }}" target="_blank" rel="noopener">{{ job.link_text }}</a>{% else %}{{ job.link_text }}{% endif %}
+          <span class="resume-timeline">{{ job.title }}{% if job.dates %}: {{ job.dates }}{% endif %}</span>
+        </h4>
+        {%- if job.location %}
+        <h6 class="location">{{ job.location }}</h6>
+        {%- endif %}
+        {%- if job.groups %}
+        {%- for g in job.groups %}
+        <h5 class="resume-group">{{ g.name }}</h5>
+        <ul>
+          {%- for b in g.bullets %}
+          <li>{{ b | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+          {%- endfor %}
+        </ul>
+        {%- endfor %}
+        {%- else %}
+        <ul>
+          {%- for b in job.bullets %}
+          <li>{{ b | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+          {%- endfor %}
+        </ul>
+        {%- endif %}
+        {%- endfor %}
+      </dd>
+    </div>
+    <div class="section res-schools">
+      <dt>Education</dt>
+      <dd>
+        {%- for e in r.education %}
+        <h4>{{ e.school }} - {{ e.location }}</h4>
+        <p>{{ e.degree }}</p>
+        {%- endfor %}
+      </dd>
+    </div>
+  </dl>
+</div>
